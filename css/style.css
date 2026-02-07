@@ -1,0 +1,100 @@
+/* Common CSS Start Here */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ul, li {
+    list-style: none;
+}
+a {
+    text-decoration: none;
+}
+body {
+    font-family: Arial, sans-serif;
+}
+.container {
+    width: 90%;
+    margin:  auto;
+
+}
+.row {
+    display: flex;
+    gap: 15px;
+}
+.align-center {
+    text-align: center;
+}
+.justify-center {
+    justify-content: center;
+}
+
+img {
+    max-width: 100%;
+}
+/** Common CSS End Here **/
+/* photo galleryStart Here */
+h2{
+    text-align: center;
+    margin: 20px 0;
+    color: rgb(143, 37, 37);
+    cursor: pointer;
+}
+ section{
+    /* display: flex; */
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-content: center;
+    align-items: center;
+    height: 100vh; 
+}
+section img{ 
+    
+    width: 300px;
+    height:500px;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    display: block; 
+    cursor: pointer; 
+}  
+
+.popup{
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.50);
+    backdrop-filter: blur(5px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    visibility:hidden ;
+    opacity: 0;
+    transition: all 0.40s ease;
+
+}
+.popup.show{
+    visibility: visible;
+    opacity: 1;
+}
+
+.popup img{
+    height: 500px;
+    width: 300px;
+}
+.popup .popcnt{
+    position: relative;
+}
+.popup .closebtn{
+    position: absolute;
+    top: 5px;
+    left: 270px;
+    font-size: 25px;
+    cursor: pointer;
+    background-color: transparent;
+    color: rgb(182, 164, 164);
+    border: none;
+
+}
+.popup .closebtn:hover{
+    color: rgb(143, 37, 37);
+
+}
